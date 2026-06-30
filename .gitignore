@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Local vector store (rebuilt by `ingest`)
+.chroma/
+chroma_db/
+
+# Environment
+.env
+
+# Your own documents (keep the corpus out of git)
+data/docs/
+
+# OS
+.DS_Store
+Thumbs.db
